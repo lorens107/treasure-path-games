@@ -448,7 +448,7 @@ _i=s.index('function stepSpin');_j=s.index('function stepPath',_i)
 _ch=_re.sub(r'\$\("(spinGo|wheelG|spinRes|spinNext)"\)',r'o.querySelector("#\1")',s[_i:_j])
 assert _ch!=s[_i:_j]
 s=s[:_i]+_ch+s[_j:]
-must('</header>\n\n<main>','</header>\n<div class="save-warn" id="saveWarn" role="alert"><b>Student information is only saved in this browser.</b> Once you close it, it is gone. Print from teacher view to save.</div>\n\n<main>')
+must('</header>\n\n<main>','</header>\n<div class="save-warn" id="saveWarn" role="alert"><b>Student information is only saved in this browser, and it can be lost.</b> A restart, clearing browser data, or a private window can wipe it. Print from teacher view (or print to PDF) to keep a copy.</div>\n\n<main>')
 must('${cloud()?"Saves to your private list in this artifact. Only you can see it.":"Saving in this browser only. Sign in and open the artifact from your account to save across devices."}`','${cloud()?"Saves to your private list in this artifact. Only you can see it.":""}`;{const w=$("saveWarn");if(w)w.hidden=cloud()}')
 must('.student-screen [data-teacher-only]{display:none!important}','.student-screen [data-teacher-only]{display:none!important}.save-warn{background:#FFE9A8;color:#4A3300;border-bottom:2px solid #D9A400;padding:8px 16px;font-size:14px;text-align:center}.save-warn[hidden]{display:none}@media print{.save-warn{display:none!important}}')
 must('<p id="newModalText" style="margin:0 0 16px"></p>','<p class="save-warn" style="margin:0 0 12px;border:2px solid #D9A400;border-radius:8px"><b>Warning: all student information will be lost.</b> It is only saved in this browser. Print from teacher view (or print to PDF) to save it before you start over.</p><p id="newModalText" style="margin:0 0 16px"></p>')
