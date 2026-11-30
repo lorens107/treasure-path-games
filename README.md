@@ -11,6 +11,7 @@ Student assessment games for all 10 learning periods, on one site. The first scr
 
 - `docs/help.html` is the teacher Help page. It is plain HTML, edited by hand, and the build does not touch it. The game links to it from the top bar and the setup screen.
 
+- **Mystery picture, movement breaks, strengths certificate**: code in `source/gx/features.py` (loaded by `apply.py`). Movement breaks are stored as `ui.mv` so they ride along in saved games and backups.
 - **Save to file / Load from file** (setup screen) back up and restore saved setups, games, and student ratings as one `.json` file. The code lives in `source/gx/apply.py` (search for `treasure-path-backup`).
 
 ## Rebuild after a change
