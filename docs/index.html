@@ -2465,14 +2465,14 @@ window.TPMARK=window.TPMARK||function(v,ctx,units,auto,find){
  paint(!Object.keys(M).length);
 };
 
-/* TPELK: sound boxes (Elkonin boxes), an optional support. Hidden until the teacher turns them on. Tap a box per sound; tap again to clear. */
+/* TPELK: Elkonin boxes (also called sound boxes), an optional support. Hidden until the teacher turns them on. Tap a box per sound; tap again to clear. */
 window.TPELK=window.TPELK||function(v){
  if(!v)return;
  var rows=v.querySelectorAll(".elk");
  if(rows.length&&!v.querySelector(".elk-tog")){
   var bar=document.createElement("div");bar.className="elk-tog no-print";bar.style.cssText="margin:8px 0";
   var btn=document.createElement("button");btn.type="button";btn.className="btn ghost";btn.setAttribute("aria-pressed","false");
-  var show=function(on){rows.forEach(function(r){r.style.display=on?"flex":"none"});btn.textContent=on?"Hide sound boxes":"Show sound boxes (optional support)";btn.setAttribute("aria-pressed",on?"true":"false")};
+  var show=function(on){rows.forEach(function(r){r.style.display=on?"flex":"none"});btn.textContent=on?"Hide Elkonin boxes":"Show Elkonin boxes (optional support)";btn.setAttribute("aria-pressed",on?"true":"false")};
   btn.addEventListener("click",function(){show(btn.getAttribute("aria-pressed")!=="true")});
   bar.appendChild(btn);rows[0].parentNode.insertBefore(bar,rows[0]);show(false);
  }
