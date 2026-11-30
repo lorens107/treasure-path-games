@@ -45,7 +45,15 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <div class="card">
 <h2>What Treasure Path is</h2>
 <p>Treasure Path is a game you run with one student at a time to check grade-level standards. You choose what to check, the student plays, and you score what you see. It gives you counts, ratings, and gradebook lines at the end.</p>
-<p>It is built for your assessment, not for the student to use alone. It covers TK to grade 8, with one game board for each of the 10 learning periods. The game shows an estimated time before you start, so you can fit it into your meeting.</p>
+<p>It is built for your assessment, not for the student to use alone. It covers TK to grade 8 in reading, writing, math, science, and social studies, with one game board for each of the 10 learning periods. The game shows an estimated time before you start, so you can fit it into your meeting.</p>
+<h3>Words used on this page</h3>
+<ul>
+<li><b>LP:</b> learning period.</li>
+<li><b>Stop:</b> one activity on the game map. Each stop checks one or more standards.</li>
+<li><b>Key:</b> your printout of the questions, answers, and directions for each stop.</li>
+<li><b>Record sheet:</b> the key with room for your counts and notes, in the same order as the game.</li>
+<li><b>CT:</b> credentialed teacher. Gradebook lines start with "With CT," to show the work was done with the teacher.</li>
+</ul>
 <p class="toc">
 <a href="#start">Quick start</a>
 <a href="#setup">Setup choices</a>
@@ -53,9 +61,8 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <a href="#run">Running the game</a>
 <a href="#supports">Supports</a>
 <a href="#rate">Ratings and gradebook lines</a>
-<a href="#saved">Saved games</a>
-<a href="#save">Saving</a>
-<a href="#fix">Fixes</a>
+<a href="#saved">Saving and backups</a>
+<a href="#fix">Quick fixes</a>
 </p>
 </div>
 
@@ -67,7 +74,9 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <li>Choose <b class="btn">Type of checks</b> and <b class="btn">What do you want to assess?</b></li>
 <li>If you chose "Standards I choose," tick the standards you want.</li>
 <li>Click <b class="btn">Student screen</b>. A second window opens. Share only that window in Zoom.</li>
-<li>Click <b class="btn">Start the hunt</b>.</li>
+<li>Click the start button. It is named for the LP, such as <b class="btn">Start the hunt</b> in LP 1.</li>
+<li>The student picks a trail (unless Game extras are off). Click a stop on the map, run it, enter the counts, and click the button at the bottom of the stop to finish it, such as <b class="btn">Collect gem</b>.</li>
+<li>When you are done, click <b class="btn">Teacher</b> for the ratings and gradebook lines, then <b class="btn">Save for this student</b>.</li>
 </ol>
 <div class="note"><b>Do not type real student names.</b> The site is public. Use initials or an ID only.</div>
 </div>
@@ -85,12 +94,12 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 </table>
 <h3>Checkboxes</h3>
 <ul>
-<li><b class="btn">Game extras</b> covers sticker picks, bonus spins, and path choices. Turn it off for a shorter, plainer sitting.</li>
+<li><b class="btn">Game extras</b> covers sticker picks, bonus spins, and the trail the student picks at the start. Turn it off for a shorter, plainer sitting.</li>
 <li><b class="btn">Picture supports at every stop</b> shows a picture beside plain, concrete words and a scene picture at stops that have one. Pictures stay off at stops that check reading words or word meaning. You can also switch it on or off at any stop.</li>
 </ul>
 <h3>Other setup buttons</h3>
 <ul>
-<li><b class="btn">Save setup for this student</b> saves your setup choices so the game is ready to go. See <a href="#saved">Saved games and saved students</a>.</li>
+<li><b class="btn">Save setup for this student</b> saves your setup choices so the game is ready to go. See <a href="#saved">Saving and backups</a>.</li>
 <li><b class="btn">Print for the student</b> prints the same game as a paper packet with room to write and no answers. Use it for a student who does better with pencil and paper than a shared screen.</li>
 </ul>
 </div>
@@ -113,26 +122,43 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <li>Keep the main window for yourself. The answers, directions, and counts are only there.</li>
 <li>If the second window does not open, your browser blocked the pop-up. Allow pop-ups for this page and click the button again.</li>
 </ul>
+<h3>The buttons across the top</h3>
+<table>
+<tr><th>Button</th><th>What it does</th></tr>
+<tr><td><b class="btn">Supports</b>, <b class="btn">Print for student</b>, <b class="btn">Student screen</b></td><td>Show on the setup screen and at a stop. They are not on the map, so open a stop to find them.</td></tr>
+<tr><td><b class="btn">Map</b></td><td>Goes back to the map from a stop.</td></tr>
+<tr><td><b class="btn">Finish the game</b></td><td>Ends the game and shows the celebration screen.</td></tr>
+<tr><td><b class="btn">Teacher</b></td><td>Opens Teacher view with the key, ratings, and gradebook lines.</td></tr>
+<tr><td><b class="btn">Save game</b></td><td>Shows once the game has started. Saves the game so you can resume it later.</td></tr>
+<tr><td><b class="btn">New game</b></td><td>Clears the current game and goes back to the setup screen. It warns you first.</td></tr>
+<tr><td><b class="btn">Help</b></td><td>Opens this page in a new tab.</td></tr>
+</table>
+<p>The top bar also shows how many gems the student has collected and how much time is left, such as "1 left, 5 to 9 minutes."</p>
+<h3>Starting the game</h3>
+<p>After you click the start button, the student picks a trail, such as the Jungle trail or the Beach trail. Both trails visit every stop. This screen is skipped if Game extras are off.</p>
 <h3>At each stop</h3>
 <ol>
-<li>Click a stop on the map to open it.</li>
-<li>Follow the <b>What you do</b> steps under the stop. They tell you what to say and what to look for.</li>
-<li>Type the number the student got right in the stop's counts. If you stop early, change the number after "of" to the number you actually asked.</li>
+<li>Click a number on the map to open the stop.</li>
+<li>Follow the <b>What you do, the answers, and the counts</b> panel under the stop. It tells you what to say, what the answers are, and what to look for. The student does not see it.</li>
+<li>Type the number the student got right in the counts. If you stop early, change the number after "of" to the number you actually asked.</li>
 <li>If a key lists a Partial answer, leave it out of the right count and write what the student did in Notes.</li>
+<li>Tick <b>Needed prompts</b> if the student needed you to prompt them. Use <b>Notes</b> for anything else you want to remember.</li>
+<li>Click the button below the stop to finish it. It is named for the LP, such as <b class="btn">Collect gem</b>, <b class="btn">Pick apple</b>, or <b class="btn">Plant seed</b>. In grades 6 to 8 it says <b class="btn">Mark done</b>.</li>
 </ol>
 <h3>Who reads the questions</h3>
 <ul>
 <li>TK to grade 2: you read the directions and every question aloud. The student answers out loud unless the directions say to write.</li>
 <li>Grade 3 and up: the student reads the directions and questions off the screen. If you read any aloud, mark <b class="btn">Questions read aloud</b> under Supports.</li>
 </ul>
-<p>Reading passages that the student reads on their own are written at grade level. Passages you read aloud may be harder, since the student never reads them.</p>
+<h3>Reading fluency stops</h3>
+<p>When the student reads a passage aloud, use the timer under the passage to get words correct per minute. You can mark the words the student missed. Missed words and the last word read at one minute go into the full notes.</p>
 </div>
 
 <div class="card" id="supports">
 <h2>Supports</h2>
-<p>The <b class="btn">Supports</b> button opens a tray with three things:</p>
+<p>The <b class="btn">Supports</b> button opens a tray with three things. What shows depends on the stop.</p>
 <ul>
-<li><b>Tools for the stop</b>, such as a number line, ten frame, word help, or answer starters. Which ones show depends on the stop.</li>
+<li><b>Tools for the stop</b>, such as a number line, ten frame, word help, answer starters, or a question word card.</li>
 <li><b>Mark if used</b>, for things you did yourself: questions read aloud, passage read aloud, directions repeated or reworded, counters or real objects, extra time, adult wrote the student's words, or a break.</li>
 <li><b>Screen options</b>: bigger text, more spacing, one question at a time, and picture supports.</li>
 </ul>
@@ -142,10 +168,19 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <div class="card" id="rate">
 <h2>Ratings and gradebook lines</h2>
 <div class="note">Before you click <b class="btn">Teacher</b>, stop sharing your screen. Teacher view shows the answers.</div>
+<h3>The rating scale</h3>
+<table>
+<tr><th>Rating</th><th>Meaning</th></tr>
+<tr><td>1</td><td>Beginning</td></tr>
+<tr><td>2</td><td>Approaching</td></tr>
+<tr><td>3</td><td>Proficient</td></tr>
+<tr><td>4</td><td>Advanced</td></tr>
+</table>
+<h3>Teacher view</h3>
 <p>Teacher view has three tabs:</p>
 <ul>
-<li><b>Key and record sheet</b> shows the questions, passages, answers, and your notes in the same order as the game. Use the checkboxes to hide answers or directions. Print it or print to PDF.</li>
-<li><b>Ratings and gradebook lines</b> suggests a rating for each standard from your counts.</li>
+<li><b>Key and record sheet</b> shows the questions, passages, answers, and your notes in the same order as the game. Use the checkboxes to hide answers or directions. Click <b class="btn">Download to print</b> for a file you can open and print, or print this tab or save it as a PDF.</li>
+<li><b>Ratings and gradebook lines</b> suggests a rating for each standard from your counts. You can change any rating and edit any gradebook note before you save. <b class="btn">Use all suggested ratings</b> accepts them all at once.</li>
 <li><b>Saved students</b> lists students saved in this browser.</li>
 </ul>
 <h3>How ratings are suggested</h3>
@@ -161,11 +196,18 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <li>The game never suggests a 4. A 4 needs mastery at grade level and proficiency at the next grade level in the same sample, and the game only collects grade-level evidence.</li>
 </ul>
 <h3>Gradebook lines</h3>
-<p>Every line starts with "With CT," so it is clear the work was done with the teacher. Use <b class="btn">Copy gradebook lines</b> to paste them into your gradebook, and <b class="btn">Copy full notes</b> for the longer notes from the game.</p>
+<p>Every line starts with "With CT," (credentialed teacher) so it is clear the work was done with the teacher. Use <b class="btn">Copy gradebook lines</b> to paste them into your gradebook, and <b class="btn">Copy full notes</b> for the longer notes from the game.</p>
+<p>The full notes record whether the student was independent. If you did not tick <b>Needed prompts</b> and used no supports, the note for that stop says "Independent." If you ticked it, it says "Needed prompts." If you used supports, it lists them.</p>
 </div>
 
 <div class="card" id="saved">
-<h2>Saved games and saved students</h2>
+<h2>Saving and backups</h2>
+<div class="note"><b>Student information is only saved in this browser, and it can be lost.</b> A computer restart, clearing browser data, a private window, or a different computer can wipe it. Before you close the browser, do these three things:
+<ol style="margin:6px 0 0">
+<li>Click <b class="btn">Save for this student</b> on the ratings tab.</li>
+<li>Print from Teacher view, or print to PDF.</li>
+<li>Click <b class="btn">Save to file</b> on the setup screen.</li>
+</ol></div>
 <p>There are three different save buttons. They keep different things.</p>
 <table>
 <tr><th>Button</th><th>Where it is</th><th>What it keeps</th><th>Reopen it from</th></tr>
@@ -179,7 +221,7 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <li>Type the student's initials or ID. It will not save without one.</li>
 <li>If you chose "Standards I choose," tick at least one standard first.</li>
 <li>Click <b class="btn">Save setup for this student</b>. A message at the bottom of the screen confirms it.</li>
-<li>Later, find the student in <b>Saved games</b> on the setup screen and click <b class="btn">Open setup</b>. Your choices come back. Press <b class="btn">Start the hunt</b> when you are ready.</li>
+<li>Later, find the student in <b>Saved games</b> on the setup screen and click <b class="btn">Open setup</b>. Your choices come back. Click the start button when you are ready.</li>
 </ol>
 <h3>The Saved games list</h3>
 <ul>
@@ -202,34 +244,29 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <li>If you load a file into a browser that already has data, nothing newer is replaced. For each student, the newest copy wins. A game that is open on the screen is never replaced.</li>
 <li>The file holds student initials and ratings. Keep it private, like any student record. Do not post it or send it by email to people who do not need it.</li>
 </ul>
-<div class="note"><b>Saved games are stored only in the browser you saved them in, and they can be lost.</b> They can be wiped by a computer restart (some computers are set to clear browser data when they close), clearing browser data, a private or incognito window, or switching browsers or computers. Do not count on them overnight. Use <b class="btn">Save to file</b> as your backup, and print from Teacher view, or print to PDF, for anything you cannot lose.</div>
-</div>
-
-<div class="card" id="save">
-<h2>Saving your work</h2>
-<div class="note"><b>Student information is only saved in this browser, and it can be lost.</b> A computer restart, clearing browser data, a private window, or a different computer can wipe it. Print from Teacher view, or print to PDF, to keep a copy.</div>
-<ul>
-<li>Click <b class="btn">Save for this student</b> on the ratings tab to keep ratings and notes with the student.</li>
-<li><b class="btn">New game</b> clears the current stickers and notes. It warns you first and offers to open Teacher view so you can print.</li>
-<li>To keep data across restarts and computers, use <b class="btn">Save to file</b> on the setup screen. See <a href="#saved">Saved games and saved students</a>.</li>
-<li>The page loads about 14 MB the first time. After you pick an LP and grade, one more file of 1 to 2 MB loads.</li>
-</ul>
 </div>
 
 <div class="card" id="fix">
 <h2>Quick fixes</h2>
 <p class="q">The student window did not open.</p>
 <p>Allow pop-ups for this site, then click <b class="btn">Student screen</b> again.</p>
+<p class="q">I cannot find Supports or Student screen.</p>
+<p>They are not on the map. Open a stop and they show in the top bar.</p>
 <p class="q">The student can see answers.</p>
 <p>You shared your whole screen or the main window. Stop sharing and share only the Student screen window.</p>
 <p class="q">My saved students are gone.</p>
 <p>They are stored in one browser on one computer. Check that you are in the same browser, and that it was not cleared. If you have a backup file, click <b class="btn">Load from file</b> on the setup screen to bring them back. Without a backup they cannot be recovered, so print or save to file after each student.</p>
 <p class="q">The game shows "Loading the game."</p>
-<p>Wait a few seconds. The first load is large. If it does not finish, refresh the page.</p>
+<p>Wait a few seconds. The page is about 14 MB the first time, and after you pick an LP and grade, one more file of 1 to 2 MB loads. If it does not finish, refresh the page.</p>
 <p class="q">A standard I wanted is not in the list.</p>
 <p>The list follows the grade and <b class="btn">Type of checks</b> you picked. Change either one and look again.</p>
 <p class="q">I only have a few minutes.</p>
 <p>Pick fewer standards, or turn off <b class="btn">Game extras</b>. The time estimate drops as you do.</p>
+</div>
+
+<div class="card">
+<h2>Feedback is welcome</h2>
+<p>If something on this page is unclear, missing, or wrong, or if the game does something this page does not explain, please tell the teacher who shared Treasure Path with you.</p>
 </div>
 
 </main>
