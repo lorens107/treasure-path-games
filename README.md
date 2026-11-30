@@ -9,6 +9,8 @@ Student assessment games for all 10 learning periods, on one site. The first scr
 - `source/work/patched_base.html` is the base game file the build starts from.
 - `source/split/build.py` splits the finished game into `docs/index.html` and the files in `docs/data/`.
 
+- `docs/help.html` is the teacher Help page. It is plain HTML, edited by hand, and the build does not touch it. The game links to it from the top bar and the setup screen.
+
 ## Rebuild after a change
 From the `source` folder:
 
