@@ -53,6 +53,7 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 <a href="#run">Running the game</a>
 <a href="#supports">Supports</a>
 <a href="#rate">Ratings and gradebook lines</a>
+<a href="#saved">Saved games</a>
 <a href="#save">Saving</a>
 <a href="#fix">Fixes</a>
 </p>
@@ -89,7 +90,7 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 </ul>
 <h3>Other setup buttons</h3>
 <ul>
-<li><b class="btn">Save setup for this student</b> saves the LP, grade, and standards under the student's name. Open it later from Saved games.</li>
+<li><b class="btn">Save setup for this student</b> saves your setup choices so the game is ready to go. See <a href="#saved">Saved games and saved students</a>.</li>
 <li><b class="btn">Print for the student</b> prints the same game as a paper packet with room to write and no answers. Use it for a student who does better with pencil and paper than a shared screen.</li>
 </ul>
 </div>
@@ -161,6 +162,34 @@ code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95e
 </ul>
 <h3>Gradebook lines</h3>
 <p>Every line starts with "With CT," so it is clear the work was done with the teacher. Use <b class="btn">Copy gradebook lines</b> to paste them into your gradebook, and <b class="btn">Copy full notes</b> for the longer notes from the game.</p>
+</div>
+
+<div class="card" id="saved">
+<h2>Saved games and saved students</h2>
+<p>There are three different save buttons. They keep different things.</p>
+<table>
+<tr><th>Button</th><th>Where it is</th><th>What it keeps</th><th>Reopen it from</th></tr>
+<tr><td><b class="btn">Save setup for this student</b></td><td>Setup screen</td><td>Your setup choices: LP, grade, type of checks, and the standards and parts you ticked. No student work yet.</td><td>Saved games, button <b class="btn">Open setup</b></td></tr>
+<tr><td><b class="btn">Save game</b></td><td>Top bar, once a game has started</td><td>The game so far: stops done, counts, notes, and supports used. After you click it once, it keeps saving as you go.</td><td>Saved games, button <b class="btn">Resume</b></td></tr>
+<tr><td><b class="btn">Save for this student</b></td><td>Teacher view, ratings tab</td><td>The final ratings and notes for the student.</td><td>Saved students (a tab in Teacher view, and a row of names on the setup screen)</td></tr>
+</table>
+<h3>Using Save setup for this student</h3>
+<p>Use it to get ready before a meeting. Set up the game, save it, and the student's game is waiting for you later.</p>
+<ol>
+<li>Type the student's initials or ID. It will not save without one.</li>
+<li>If you chose "Standards I choose," tick at least one standard first.</li>
+<li>Click <b class="btn">Save setup for this student</b>. A message at the bottom of the screen confirms it.</li>
+<li>Later, find the student in <b>Saved games</b> on the setup screen and click <b class="btn">Open setup</b>. Your choices come back. Press <b class="btn">Start the hunt</b> when you are ready.</li>
+</ol>
+<h3>The Saved games list</h3>
+<ul>
+<li>It appears on the setup screen once you have saved something. Each row shows the student, the LP, the grade, and where things stand: "Setup ready, not started," "Started, no stops done," or "In progress" with how many stops are done.</li>
+<li>Click <b class="btn">Open setup</b> on a setup that has not been started, or <b class="btn">Resume</b> on a game in progress.</li>
+<li>Each student can have one saved game for each LP and grade. Saving again for the same student, LP, and grade replaces the earlier one.</li>
+<li>If that student already has stops done in that LP and grade, the first click only shows a warning. Click again to replace the game in progress with a fresh setup.</li>
+<li><b class="btn">Delete</b> asks you to click a second time before it removes the row.</li>
+</ul>
+<div class="note"><b>Saved games live in this browser too.</b> They are on the computer and browser you saved them in, and they go if the browser data is cleared. Print from Teacher view to keep a copy.</div>
 </div>
 
 <div class="card" id="save">
