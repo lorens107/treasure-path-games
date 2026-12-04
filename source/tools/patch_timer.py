@@ -1,0 +1,14 @@
+p="docs/index.html"
+s=open(p,encoding="utf-8").read()
+def rep(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a[:80])
+    s=s.replace(a,b)
+fn=r'''function ctSecs(d){d=String(d||"");let m=d.match(/(\d+)\s*(?:to|-)\s*(\d+)\s*(minutes?|seconds?)/i);if(m)return+m[2]*(/^m/i.test(m[3])?60:1);m=d.match(/(\d+)\s*(minutes?|seconds?)/i);if(m)return+m[1]*(/^m/i.test(m[2])?60:1);m=d.match(/\b(?:a|one)\s+minute\b/i);if(m)return 60;return 0}
+function ctimerHtml(st){try{if(!st||st.lv||!st.parts)return"";const secs=[];st.parts.forEach(p=>{if(!p||typeof p.dir!=="string")return;const n=ctSecs(p.dir);if(n&&secs.indexOf(n)<0)secs.push(n)});if(!secs.length)return"";const f=n=>Math.floor(n/60)+":"+String(n%60).padStart(2,"0");const chips=secs.length>1?secs.map((n,i)=>`<button class="chip${i?"":" on"}" data-ct="set" data-secs="${n}">${f(n)}</button>`).join(""):"";return`<div class="teacher-read tbar ctimer" data-teacher-only="1" data-secs="${secs[0]}"><div class="tb-txt"><b>Timer. Only you see this.</b> The direction names a time limit. Click Start when the student begins.</div><div class="tb-ctl">${chips}<button class="chip" data-ct="go">Start</button><button class="chip" data-ct="stop">Stop</button><button class="chip" data-ct="reset">Reset</button><strong class="tb-clock" data-ct="show">${f(secs[0])}</strong><span class="tb-flag" data-ct="flag"></span></div></div>`}catch(e){return""}}
+let ctInt=null;function ctimerBind(v){clearInterval(ctInt);const bar=v&&v.querySelector(".ctimer");if(!bar)return;let lim=+bar.dataset.secs,end=0,left=lim*1000;const show=bar.querySelector('[data-ct="show"]'),flag=bar.querySelector('[data-ct="flag"]'),f=ms=>{const s=Math.ceil(ms/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};const paint=()=>{const ms=end?Math.max(0,end-Date.now()):left;show.textContent=f(ms);const over=ms<=0;bar.classList.toggle("tb-over",over);flag.textContent=over?"Time is up.":"";if(end&&over){end=0;left=0;clearInterval(ctInt)}};bar.querySelectorAll('[data-ct="set"]').forEach(b=>b.onclick=()=>{clearInterval(ctInt);end=0;lim=+b.dataset.secs;left=lim*1000;bar.querySelectorAll('[data-ct="set"]').forEach(x=>x.classList.toggle("on",x===b));paint()});bar.querySelector('[data-ct="go"]').onclick=()=>{if(left<=0)left=lim*1000;end=Date.now()+left;clearInterval(ctInt);ctInt=setInterval(()=>{if(!bar.isConnected){clearInterval(ctInt);return}paint()},250);paint()};bar.querySelector('[data-ct="stop"]').onclick=()=>{if(!end)return;left=Math.max(0,end-Date.now());end=0;clearInterval(ctInt);paint()};bar.querySelector('[data-ct="reset"]').onclick=()=>{clearInterval(ctInt);end=0;left=lim*1000;paint()}}
+'''
+rep('function stopBody(st){if(st.lv)',fn+'function stopBody(st){if(st.lv)')
+rep('let k=1,h=tbarHtml(st);','let k=1,h=tbarHtml(st)||ctimerHtml(st);')
+rep('tbarBind(v,st);qIdx=0;','tbarBind(v,st);ctimerBind(v);qIdx=0;')
+open(p,"w",encoding="utf-8").write(s);print("ok")
