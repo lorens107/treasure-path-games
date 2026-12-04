@@ -2211,7 +2211,7 @@ function isReading(std){return (std||[]).some(function(c){return RFSTD.test(c)})
 function fixDir(d){
  if(!d)return d;
  d=d.replace(/Read the story if you have not read it yet\./,"Listen while your teacher reads the story again.");
- d=d.replace(/(^|[.!?] )Read ((?!each word|each line|each banner|each sign|the little book|the same text|the word |the story out loud in)[^.!?]*?)( out loud| with your teacher)?\./g,function(m,a,x){return a+"Listen while your teacher reads "+x+"."});
+ d=d.replace(/(^|[.!?] )Read ((?!each word|each line|each banner|each sign|the little book|the same text|the word |the story out loud in)[^.!?]*?)( out loud| with your teacher)?\./g,function(m,a,x){return a+"Listen while your teacher reads "+x.replace(/ to yourself$/,"")+"."});
  d=d.replace(/hold it up or read it to your teacher/,"hold it up or tell your teacher what you wrote").replace(/Or read it to your teacher\./,"Or tell your teacher what you wrote.").replace(/read it to your teacher/g,"tell your teacher what you wrote");
  return d}
 window.GXfixDir=fixDir;
