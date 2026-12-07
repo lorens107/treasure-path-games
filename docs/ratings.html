@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Treasure Path suggests ratings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF3E0;--card:#FFFFFF;--ink:#3B2A1B;--muted:#66513A;--sea:#6B4A2B;--sea-soft:#F1E0BC;--gold:#E6B422;--line:#A18665;--coral:#CC4B38;
+--font:"Andika","Century Gothic",Verdana,sans-serif;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 var(--font)}
+header.top{background:var(--sea);color:#fff;padding:18px 20px}
+header.top .in{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header.top h1{margin:0;font-size:1.5rem}
+header.top a{background:#fff;color:var(--sea);text-decoration:none;font-weight:700;border-radius:12px;padding:8px 16px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px 22px;margin:0 0 18px}
+h2{margin:0 0 8px;font-size:1.35rem;color:var(--sea)}
+h3{margin:18px 0 6px;font-size:1.05rem}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 10px;padding-left:1.3em}
+li{margin:0 0 6px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.toc a{background:var(--sea-soft);color:var(--ink);text-decoration:none;border-radius:999px;padding:6px 14px;font-size:.95rem;font-weight:700}
+.toc a:hover{background:var(--gold)}
+.note{background:#FFE9A8;border:2px solid #D9A400;border-radius:12px;padding:10px 14px;margin:0 0 12px;color:#4A3300}
+.tip{background:var(--sea-soft);border-radius:12px;padding:10px 14px;margin:0 0 12px}
+b.btn,.k{background:var(--sea-soft);border:1px solid var(--line);border-radius:8px;padding:0 7px;font-weight:700;font-size:.95em;white-space:nowrap}
+table{border-collapse:collapse;width:100%;margin:0 0 10px;font-size:.98rem}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--sea-soft)}
+code{background:var(--sea-soft);padding:1px 6px;border-radius:6px;font-size:.95em}
+.q{font-weight:700;margin:14px 0 2px}
+@media print{header.top a,.toc{display:none}body{background:#fff}.card{border:1px solid #000;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><h1>How suggested ratings are decided</h1><a href="help.html">Back to Help</a></div></header>
+<main>
+
+<div class="card">
+<h2>The short version</h2>
+<p>For each standard, the game adds up every right answer and every question asked across all the stops that touch that standard. It turns that into a percent and suggests a 1, 2, or 3. If you ticked <b>Needed a hint</b>, a 3 is lowered to a 2. The game never suggests a 4. You can change any rating before you save.</p>
+<p class="toc">
+<a href="#counts">Where the counts come from</a>
+<a href="#taps">Tap boxes</a>
+<a href="#add">How counts are added up</a>
+<a href="#scale">The scale</a>
+<a href="#fluency">Reading fluency</a>
+<a href="#hints">Hints</a>
+<a href="#supports">Supports</a>
+<a href="#four">Why no 4</a>
+<a href="#note">The gradebook note</a>
+<a href="#examples">Worked examples</a>
+</p>
+</div>
+
+<div class="card" id="counts">
+<h2>Where the counts come from</h2>
+<p>Every stop has a count for each activity, written as "__ of __ correct." There are three ways a count gets filled in.</p>
+<ul>
+<li><b>You tap the number beside a question.</b> Tap once for right, twice for missed. Where the answer key lists a partial answer, tap twice for partly right and three times for missed. The count fills in for you.</li>
+<li><b>You type the count</b> into the two boxes yourself.</li>
+<li><b>You tap words or letters in a dashed box</b> (see below). On some activities this fills the count. On others it only adds a note.</li>
+</ul>
+<p>A partly right answer counts as asked but not as right. It lowers the percent the same way a miss does, and the note records what was partly right.</p>
+<div class="note">Pick one way per activity. The tapped question numbers and the dashed tap box both write to the same count, so whichever you touched last wins.</div>
+</div>
+
+<div class="card" id="taps">
+<h2>Tap boxes: do they fill the count or only add a note?</h2>
+<p>The dashed box that says "Teacher: tap each word the student missed" is different on different activities. The box tells you which kind it is in its last sentence.</p>
+<table>
+<tr><th>What the box says</th><th>What tapping does</th></tr>
+<tr><td>"The count box above fills in for you."</td><td>The taps set the count. See the two kinds below.</td></tr>
+<tr><td>"This only adds a note to your Notes box. Mark the question itself right or wrong with the number beside it."</td><td>The taps are for your record. The count comes from the number beside each question.</td></tr>
+</table>
+<h3>Word sets such as A, B, and C</h3>
+<p>Each set is one question. A set counts as correct only if no word in it was tapped. The count is the number of sets with no taps. The "3 of 5 words (60%)" line under each set is for your information and does not change the count.</p>
+<p>Example, Decode phonics words alone: set A has 2 words tapped, set B has none, set C has 2 words tapped. The count is <b>1 of 3</b>.</p>
+<h3>Timed readings</h3>
+<p>The count is the number of words read correctly. If you use the 1 minute mark, only the words up to that word are counted. Words correct per minute goes in your notes.</p>
+<h3>Sounds in a word</h3>
+<p>On Sounds (phonemes), the taps only add a note, such as "ship: 2 of 3 sounds correct (missed /sh/)." The answer key says every sound must be said in order, so tap the question number twice to mark the question missed.</p>
+</div>
+
+<div class="card" id="add">
+<h2>How counts are added up</h2>
+<ul>
+<li>A standard can show up in more than one stop and more than one activity. The game adds up all the right answers and all the questions asked for that standard, then uses the total. It does not average the stops.</li>
+<li>Only activities with a count entered are included. A stop you did not finish, or left blank, does not pull a standard down.</li>
+<li>Only grade-level work is counted. Optional challenge stops are written in your notes and are not scored.</li>
+<li>If you picked only some parts of a standard, only those parts are asked, and the gradebook note says which parts were checked.</li>
+<li>A standard with no counts entered has no suggestion. It shows "No counts entered."</li>
+</ul>
+</div>
+
+<div class="card" id="scale">
+<h2>The scale</h2>
+<table>
+<tr><th>Questions asked</th><th>3 (proficient)</th><th>2 (approaching)</th><th>1 (beginning)</th></tr>
+<tr><td>5 or more</td><td>80% or more</td><td>50% to 79%</td><td>Below 50%</td></tr>
+<tr><td>4</td><td>3 or 4 right</td><td>2 right</td><td>0 or 1 right</td></tr>
+<tr><td>3</td><td>2 or 3 right</td><td>1 right</td><td>0 right</td></tr>
+<tr><td>2</td><td>2 right</td><td>1 right</td><td>0 right</td></tr>
+<tr><td>1</td><td>1 right</td><td>Not used</td><td>0 right</td></tr>
+</table>
+<p>On three or four questions, one miss still counts as a 3, so a single slip does not drop a student to a 2. On three questions, one right is a 2, so there is a step between nearly all right and none.</p>
+<p>Examples of five or more: 8 of 10 is a 3. 5 of 10 is a 2. 4 of 10 is a 1. 4 of 5 is a 3. 3 of 5 is a 2.</p>
+</div>
+
+<div class="card" id="fluency">
+<h2>Reading fluency</h2>
+<p>Standards that end in .4 under Reading Foundations (for example RF.2.4) use a stricter bar, because 80% accuracy is frustration level for reading aloud.</p>
+<table>
+<tr><th>Words read correctly</th><th>Suggested</th></tr>
+<tr><td>95% or more</td><td>3</td></tr>
+<tr><td>90% to 94%</td><td>2</td></tr>
+<tr><td>Below 90%</td><td>1</td></tr>
+</table>
+<p>This is accuracy only. Pace, expression, and self-correction go in your notes.</p>
+</div>
+
+<div class="card" id="hints">
+<h2>Hints lower a 3 to a 2</h2>
+<p>On each stop, tick <b>Needed a hint</b> if you reworded the question, gave a clue, or showed how. This is a hint from an adult. Repeating the question is not a hint.</p>
+<p>If you ticked it on a stop with a count, and the counts would give a 3, the suggestion is a <b>2</b> instead. A correct answer after a hint is not independent work, so it is not proficient yet. The Ratings tab says "Lowered from a 3 because a hint was needed" next to the suggestion so you can see it.</p>
+<h3>The exception</h3>
+<p>Some standards already include adult help in the wording. Examples are "with prompting and support" and "with guidance and support from adults." For these, a hint is part of what the standard asks, so a 3 stays a 3. The game checks the standard's own wording for phrases such as "with prompting," "with support," "with guidance," "with help," "adult support," and "help from an adult."</p>
+<h3>What a hint does not change</h3>
+<ul>
+<li>A 2 or a 1 stays the same. A hint only lowers a 3.</li>
+<li>The hint box applies to the whole stop. If the student needed a hint on only one activity, you can change that rating by hand.</li>
+</ul>
+</div>
+
+<div class="card" id="supports">
+<h2>Supports are recorded, but they do not change the suggestion</h2>
+<p>Elkonin boxes, repeated directions, extra time, counters, a read-aloud passage, bigger text, and the other items in the Supports tray are logged for the stop. They show in "Supports used on this stop," on the record sheet, and in the gradebook note. They do not lower the suggested rating by themselves, because many of them are access tools the student would use on any day. Look at the list when you decide on a final rating.</p>
+</div>
+
+<div class="card" id="four">
+<h2>Why the game never suggests a 4</h2>
+<p>A 4 needs mastery of the grade-level standard and proficiency at the next grade level's version of that standard in the same sample. These games only collect grade-level evidence, so a 4 is your call from a work sample.</p>
+</div>
+
+<div class="card" id="note">
+<h2>What the gradebook note says</h2>
+<ul>
+<li>Every line starts with "With CT,".</li>
+<li>It says what the student did, in past tense, then the counts, for example "decoded grade-level phonics words in isolation: 1 of 3 sets correct."</li>
+<li>A rating of 3 or higher says the student succeeded. A rating of 1 says the student struggled with it.</li>
+<li>Questions you marked are listed by name as right, partly right, or missed.</li>
+<li>It ends with how the work was done: "with hints" if you ticked the hint box, "independently" if you did not and used no supports, or "supports:" followed by the list.</li>
+</ul>
+<p>You can edit any note before you copy it. If you type your own note, the game uses yours.</p>
+</div>
+
+<div class="card" id="examples">
+<h2>Worked examples</h2>
+<p class="q">1. Grade 1 decoding, no hint</p>
+<p>The student reads three sets of five words. Sets A and C each have 2 words missed. Set B has none. The count is 1 of 3. On three questions, one right is a <b>2</b>.</p>
+<p class="q">2. Same student, all three sets read right, but you reworded the directions twice</p>
+<p>The count is 3 of 3, which would be a 3. You ticked <b>Needed a hint</b>, so the suggestion is a <b>2</b>.</p>
+<p class="q">3. A standard that includes adult help</p>
+<p>W.1.8 reads "With guidance and support from adults." The student gets 3 of 3 and you ticked <b>Needed a hint</b>. The suggestion stays a <b>3</b>, because the standard allows the support.</p>
+<p class="q">4. Two stops, one standard</p>
+<p>Stop 3 has 2 of 3 right on that standard. Stop 9 has 4 of 5. The game adds them: 6 of 8 is 75%, which is a <b>2</b>. It does not average a 3 and a 3.</p>
+<p class="q">5. Reading a story aloud</p>
+<p>The story has 150 words and the student misses 9. That is 141 of 150, or 94%. For a fluency standard that is a <b>2</b>. The same 94% on a non-fluency standard would be a 3.</p>
+</div>
+
+<div class="card">
+<h2>You make the final call</h2>
+<p>The suggestion is a starting point from your counts. Use <b>Use all suggested ratings</b> to accept every one, or click a different number on any standard. Your note and your rating are what go into the gradebook.</p>
+</div>
+
+</main>
+</body>
+</html>
