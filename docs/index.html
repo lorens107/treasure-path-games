@@ -2428,7 +2428,7 @@ window.TPMARK=window.TPMARK||function(v,ctx,units,auto,find){
  n.mk=n.mk||{};var M=n.mk[pi]=n.mk[pi]||{};
  var box=document.createElement("div");box.className="no-key tpmark";box.setAttribute("data-teacher-only","1");box.setAttribute("data-tpmark",pi);
  box.style.cssText="margin:14px 0;padding:10px 12px;border:2px dashed var(--line);border-radius:12px";
- var h='<p class="small" style="margin:0 0 6px"><b>Teacher:</b> tap each '+(units[0].noun?String(units[0].noun).replace(/s$/,""):"word")+' the student missed (skipped, changed, or said wrong). Tap again to undo.'+(units.some(function(u){return u.timed})?" Use Start when the student reads the first word and Stop at the last word.":"")+'</p>';
+ var h='<p class="small" style="margin:0 0 6px"><b>Teacher:</b> tap each '+(units[0].noun?String(units[0].noun).replace(/s$/,""):"word")+' the student missed (skipped, changed, or said wrong). Tap again to undo. '+(auto?"The count box above fills in for you.":"This only adds a note to your Notes box. Mark the question itself right or wrong with the number beside it.")+(units.some(function(u){return u.timed})?" Use Start when the student reads the first word and Stop at the last word.":"")+'</p>';
  units.forEach(function(u,ui){
   var words=u.w||String(u.t).split(/\s+/).filter(Boolean);
   h+='<div class="tpm-u" data-u="'+ui+'" style="margin:8px 0;padding-top:6px;border-top:1px solid var(--line)"><b>'+u.l+'.</b> ';
