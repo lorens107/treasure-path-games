@@ -75,3 +75,8 @@ must('<svg class="chest" viewBox="${T.goalBox}" role="img" aria-label="${T.goal}
 # certificate button
 must('<button class="btn primary" id="saveRec">Save for this student</button>','<button class="btn primary" id="saveRec">Save for this student</button><button class="btn ghost" id="certBtn" title="Lists only what the student did well (rated 3 or 4), in plain words, with no ratings or numbers">Strengths certificate for the family</button>')
 must('let toastT=null;function toast(msg){',JS+'let toastT=null;function toast(msg){')
+# Science only: the "All essential standards" choice reads "All science standards" (it already runs every science standard for the grade)
+must('let infoSeq=0;','function paintCheckLabel(){const o=$("suCheck")&&$("suCheck").querySelector(\'option[value="essential"]\');if(o)o.textContent=S.subj==="science"?"All science standards":S.subj==="social"?"All social studies standards":"All essential standards"}let infoSeq=0;')
+must('$("suCheck").value=S.check||mode;','$("suCheck").value=S.check||mode;paintCheckLabel();')
+must('$("suSubj").onchange=e=>{S.subj=e.target.value;save();setupInfo()}','$("suSubj").onchange=e=>{S.subj=e.target.value;save();paintCheckLabel();setupInfo()}')
+must('Checking every essential standard for the grade. That is a long sitting, so check the time before you start.','Checking every ${S.subj==="science"?"science":S.subj==="social"?"social studies":"essential"} standard for the grade. That is a long sitting, so check the time before you start.')
